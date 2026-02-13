@@ -1,0 +1,15 @@
+Package: montyhall
+Title: Simulation Tools for the Monty Hall Problem
+Version: 0.0.1
+Authors@R: 
+    person(given = "Mamelang",
+           family = "Memela",
+           role = c("aut", "cre"),
+           email = "mmemela@asu.edu")
+Description: Provides functions to simulate the Monty Hall problem,
+    including game setup, door selection, host behavior and strategy
+    comparison between staying and switching.
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
